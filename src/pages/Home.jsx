@@ -59,6 +59,7 @@ export default function Home() {
       <section className="hero">
         <img src={asset('/images/xsd.webp')} alt="Touchscreen of a SuperDry XSD cabinet reading 0.3% relative humidity at 60°C" fetchPriority="high" />
         <div className="wrap hero-copy">
+          <img className="brand-mark" src={asset('/images/superdry-totech.png')} alt="Super Dry Totech EU, more than just dry air" width="583" height="269" />
           <p className="dealer">{company.dealer}</p>
           <h1>Dry air, held exactly where you need it</h1>
           <p>Drying cabinets for moisture-sensitive components, and ductable dehumidifiers for cleanrooms.</p>

@@ -26,6 +26,7 @@ export function CabinetList() {
   return (
     <>
       <section className="wrap page">
+        <img className="brand-mark" src={asset('/images/superdry-totech.png')} alt="Super Dry Totech EU, more than just dry air" width="583" height="269" />
         <h1>SuperDry drying cabinets</h1>
         <p className="lead">Dry storage and drying for moisture-sensitive components, made by Totech Europe B.V. in Zwolle, Netherlands.</p>
         <p className="dealer">{company.name} is an authorised Totech dealer.</p>

@@ -53,6 +53,8 @@ nav a:hover, nav a.active { border-color: var(--green) }
 .hero-copy p { font-size: 1.2rem }
 .dealer { font-weight: 650; color: #2f6b1f }
 .hero-copy .dealer { font-size: 1.05rem }
+.page .brand-mark { width: min(240px, 70%); height: auto; margin: 0 0 1rem; display: block }
+.hero-copy .brand-mark { height: 120px; object-fit: contain; object-position: left center; margin: 0 0 1rem }
 .scale { background: var(--teal); color: #fff; padding: clamp(3rem, 6vw, 5rem) 0 }
 .scale h2 { color: #fff }
 .scale .lead { color: #c8dfe6 }
