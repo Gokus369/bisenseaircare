@@ -86,6 +86,16 @@ export default function Home() {
         </div>
         <img src={asset('/images/503e.webp')} alt="DJDD-503E dehumidifier with round duct collars" loading="lazy" />
       </section>
+      <section className="tint">
+        <div className="wrap split">
+          <div>
+            <h2>Automation and IoT monitoring</h2>
+            <p>Wireless temperature, humidity, energy and machine sensors with live dashboards and alerts. We are an authorised partner of Tranquility IoT &amp; Big Data Solutions (TIBS).</p>
+            <Link className="more" to="/automation-iot">See IoT monitoring</Link>
+          </div>
+          <img src={asset('/images/iot/envisense-4g.webp')} alt="EnviSense 4G temperature and humidity sensor" loading="lazy" />
+        </div>
+      </section>
       <section className="closing">
         <div className="wrap">
           <h2>Tell us about your room or your components</h2>

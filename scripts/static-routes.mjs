@@ -4,7 +4,7 @@ import { cabinets } from '../src/data/cabinets.js'
 import { ductable } from '../src/data/ductable.js'
 
 const routes = [
-  'contact', 'drying-cabinets', 'ductable-dehumidifiers',
+  'contact', 'drying-cabinets', 'ductable-dehumidifiers', 'automation-iot',
   ...cabinets.map((c) => `drying-cabinets/${c.id}`),
   ...ductable.map((p) => `ductable-dehumidifiers/${p.id}`),
 ]

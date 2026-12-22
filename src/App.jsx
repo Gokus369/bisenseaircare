@@ -6,6 +6,8 @@ import Home from './pages/Home'
 import { CabinetList, CabinetDetail } from './pages/Cabinets'
 import { DuctableList, DuctableDetail } from './pages/Ductable'
 import Contact from './pages/Contact'
+import Iot from './pages/Iot'
+import { partner } from './data/iot'
 import NotFound from './pages/NotFound'
 import WhatsAppButton from './WhatsAppButton'
 
@@ -29,6 +31,7 @@ function Header() {
         <nav id="nav" className={open ? 'open' : ''} aria-label="Main">
           <NavLink to="/drying-cabinets">Drying cabinets</NavLink>
           <NavLink to="/ductable-dehumidifiers">Ductable dehumidifiers</NavLink>
+          <NavLink to="/automation-iot">Automation &amp; IoT</NavLink>
           <NavLink to="/contact">Contact us</NavLink>
         </nav>
       </div>
@@ -45,6 +48,7 @@ function Footer() {
           <p>{company.tagline}</p>
           <p>{company.certification}</p>
           <p>{company.dealer}</p>
+          <p>{partner.line}</p>
         </div>
         <address>{company.address.map((l) => <span key={l}>{l}</span>)}</address>
         <div className="foot-links">
@@ -70,6 +74,7 @@ export default function App() {
           <Route path="/drying-cabinets/:id" element={<CabinetDetail />} />
           <Route path="/ductable-dehumidifiers" element={<DuctableList />} />
           <Route path="/ductable-dehumidifiers/:id" element={<DuctableDetail />} />
+          <Route path="/automation-iot" element={<Iot />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

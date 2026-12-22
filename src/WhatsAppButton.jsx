@@ -13,6 +13,7 @@ function messageFor(pathname) {
   else if (unit) topic = `the ${unit.model} ductable dehumidifier`
   else if (section === 'drying-cabinets') topic = 'your drying cabinets'
   else if (section === 'ductable-dehumidifiers') topic = 'your ductable dehumidifiers for cleanrooms'
+  else if (section === 'automation-iot') topic = 'TIBS automation and IoT monitoring'
   return `Hello BioSense AirCare, I would like details and a price for ${topic}.`
 }
 
