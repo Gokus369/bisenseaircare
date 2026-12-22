@@ -41,7 +41,6 @@ function HumidityScale() {
           ) : (
             cabinets.filter((c) => c.rh === rh).map((c) => (
               <Link key={c.id} className="scale-item" to={`/drying-cabinets/${c.id}`}>
-                <img src={asset(c.lineup)} alt="" />
                 <div><h3>{c.name}</h3><p>{c.kind}</p></div>
               </Link>
             ))
@@ -57,7 +56,7 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <img src={asset('/images/xsd.webp')} alt="Touchscreen of a SuperDry XSD cabinet reading 0.3% relative humidity at 60°C" fetchPriority="high" />
+        <img src={asset('/images/cabinet-sdplus.webp')} alt="SuperDry SD+ six-door drying cabinet with touchscreen control" fetchPriority="high" />
         <div className="wrap hero-copy">
           <img className="brand-mark" src={asset('/images/superdry-totech.png')} alt="Super Dry Totech EU, more than just dry air" width="583" height="269" />
           <p className="dealer">{company.dealer}</p>
@@ -76,7 +75,7 @@ export default function Home() {
           <p>Moisture trapped in a component can damage it during soldering. As an authorised dealer of Totech in the Netherlands, we supply SuperDry cabinets that store and dry parts in ESD safe conditions, from a 135-litre cabinet to a walk-in dry room.</p>
           <Link className="more" to="/drying-cabinets">Compare all {cabinets.length} cabinet series</Link>
         </div>
-        <img src={asset('/images/line-hsd.webp')} alt="Three HSD series drying cabinets" loading="lazy" />
+        <img src={asset('/images/dry-room.webp')} alt="SuperDry SDR walk-in dry room, open and closed" loading="lazy" />
       </section>
       <section className="tint"><div className="wrap"><DryingTime /></div></section>
       <section className="wrap split flip">

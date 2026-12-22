@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
-import { cabinets, packaging } from '../data/cabinets'
+import { cabinets, gallery, packaging } from '../data/cabinets'
 import { company } from '../data/company'
 import { asset } from '../asset'
 import useTitle from '../useTitle'
@@ -30,11 +30,18 @@ export function CabinetList() {
         <h1>SuperDry drying cabinets</h1>
         <p className="lead">Dry storage and drying for moisture-sensitive components, made by Totech Europe B.V. in Zwolle, Netherlands.</p>
         <p className="dealer">{company.name} is an authorised Totech dealer.</p>
+        <div className="gallery">
+          {gallery.map((g) => (
+            <Link key={g.id} to={`/drying-cabinets/${g.id}`} className={g.id === 'sdr' ? 'wide' : ''}>
+              <img src={asset(g.src)} alt={g.alt} />
+              <span>{g.caption}</span>
+            </Link>
+          ))}
+        </div>
       </section>
       <section className="wrap series">
         {cabinets.map((c) => (
           <Link className="series-row" key={c.id} to={`/drying-cabinets/${c.id}`}>
-            <img src={asset(c.lineup)} alt="" loading="lazy" />
             <div><h2>{c.name}</h2><p className="kind">{c.kind}</p><p>{c.text}</p></div>
             <dl>
               <dt>Humidity</dt><dd>{c.rhText}</dd>
@@ -47,16 +54,14 @@ export function CabinetList() {
       <section className="wrap page">
         <h2>{packaging.name}</h2>
         <p className="lead">{packaging.text}</p>
-        <img className="lineup" src={asset('/images/line-sdv.webp')} alt="Four SDV vacuum packaging machines" loading="lazy" />
         <Table label="Vacuum machine specifications" head={['Model', 'Chamber (mm)', 'Seal length', 'Vacuum pump', 'Control', 'Weight']} rows={packaging.models} />
       </section>
-      <section className="wrap split">
+      <section className="wrap page">
         <div>
           <h2>Dry Tower automated storage</h2>
           <p>Up to four drawer cabinets with a 5-axis gripper that stores and retrieves reels and trays at below 5% RH. A standard interface connects it to your MES.</p>
           <Link className="more" to="/contact?product=Dry%20Tower">Ask about the Dry Tower</Link>
         </div>
-        <img src={asset('/images/tower.webp')} alt="Dry Tower automated component store" loading="lazy" />
       </section>
     </>
   )
@@ -78,7 +83,7 @@ function Series({ c }) {
   ]
   return (
     <>
-      <section className="detail-hero">
+      <section className={c.photo ? 'detail-hero' : 'detail-hero solo'}>
         <div>
           <Link className="back" to="/drying-cabinets">All drying cabinets</Link>
           <h1>{c.name}</h1>
@@ -86,11 +91,10 @@ function Series({ c }) {
           <p className="lead">{c.text}</p>
           <Link className="btn" to={`/contact?product=${encodeURIComponent('SuperDry ' + c.name)}`}>Ask for a quote</Link>
         </div>
-        <img src={asset(`/images/${c.id}.webp`)} alt={`Close view of the ${c.name}`} />
+        {c.photo && <img src={asset(c.photo)} alt={c.name} />}
       </section>
       <section className="wrap page">
         <dl className="facts">{facts.map(([a, b]) => <div key={a}><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
-        <img className="lineup" src={asset(c.lineup)} alt={`${c.name} models`} />
         {c.models.length > 0 && (
           <>
             <h2>Models</h2>

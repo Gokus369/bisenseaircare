@@ -1,5 +1,11 @@
 // Figures as printed in the SuperDry Totech catalogue (04-2019).
 // rh = lowest level stated for the series; it places the series on the humidity scale.
+
+const photos = {
+  sdplus: '/images/cabinet-sdplus.webp',
+  sd: '/images/cabinet-sd.webp',
+  sdr: '/images/dry-room.webp',
+}
 const m = (model, ext, int, vol, kg, power, shelves) => ({ model, ext, int, vol, kg, power, shelves })
 const big = '1190 × 1533 × 630'
 const esd = 'ESD safe design (IEC 61340-5-1)'
@@ -97,7 +103,7 @@ export const cabinets = [
     models: [m('XSDR 702-24', '700 × 2060 × 850', '582 × 696 × 685', '260 L', '138 kg', '30 W/h per chamber', '2 per chamber')],
   },
   {
-    id: 'xsdc', line: 'line-xsdc-lts', name: 'XSDC series', kind: 'Cooling and long-term storage', rh: 5, rhText: 'below 5% RH (XSDC 1412-54)', recovery: '30 min to below 5% RH (XSDC 1412-54)', sensor: '±0.8% RH, ±0.2°C (XSDC 1412-54)', heat: '',
+    id: 'xsdc', name: 'XSDC series', kind: 'Cooling and long-term storage', rh: 5, rhText: 'below 5% RH (XSDC 1412-54)', recovery: '30 min to below 5% RH (XSDC 1412-54)', sensor: '±0.8% RH, ±0.2°C (XSDC 1412-54)', heat: '',
     climate: '1412-54: 10°C below room. 601: 2 to 20°C',
     text: 'XSDC 1412-54 combines drying with cooling to 10°C below the room. XSDC 601 cools to between 2 and 20°C for materials such as solder paste, without drying.',
     features: ['Insulated cabinet body', esd, 'Forced air circulation', 'Data logger on XSDC 601-02 and 1412-54'],
@@ -128,7 +134,13 @@ export const cabinets = [
     options: ['Heater with radial fan', 'Sight panels', '4 or 7-inch touchscreen'],
     models: [],
   },
-].map((c) => ({ ...c, lineup: `/images/${c.line || 'line-' + c.id}.webp` }))
+].map((c) => ({ ...c, photo: photos[c.id] }))
+
+export const gallery = [
+  { id: 'sdplus', src: '/images/cabinet-sdplus.webp', alt: 'SuperDry SD+ six-door drying cabinet with touchscreen control', caption: 'SD+ series' },
+  { id: 'sd', src: '/images/cabinet-sd.webp', alt: 'SuperDry SD six-door drying cabinet', caption: 'SD series' },
+  { id: 'sdr', src: '/images/dry-room.webp', alt: 'SuperDry SDR walk-in dry room, open and closed', caption: 'SDR walk-in dry rooms' },
+]
 
 export const packaging = {
   name: 'SDV vacuum machines',
