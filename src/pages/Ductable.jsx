@@ -37,7 +37,7 @@ export function DuctableList() {
     <>
       <section className="wrap page">
         <h1>Ductable dehumidifiers for cleanroom applications</h1>
-        <p className="lead">Ceiling-mounted units that control room humidity between 40 and 95% RH, at 5 to 38°C. Filtration and room pressure stay with your air-handling system.</p>
+        <p className="lead">Control room humidity between 40 and 95% RH, at 5 to 38°C. Filtration and room pressure stay with your air-handling system.</p>
         <Photos />
       </section>
       <section className="wrap">
