@@ -23,8 +23,12 @@ function Header() {
       <div className="wrap bar">
         <Link to="/" className="brand" aria-label="BioSense AirCare Pvt. Ltd. home">
           <img src={asset('/images/logo-mark.png')} alt="TASS" width="635" height="436" />
-          <span className="brand-name">BioSense AirCare <span className="nw">Pvt. Ltd.</span></span>
           <span className="brand-tag">Protecting what matters most</span>
+          <span className="brand-text">
+            <span className="brand-name">BioSense AirCare <span className="nw">Pvt. Ltd.</span></span>
+            <span className="brand-line">‘{company.tagline}’</span>
+            <span className="brand-cert">ISO 9001 - 2015 &amp; CE certified company</span>
+          </span>
         </Link>
         <button className="menu" aria-expanded={open} aria-controls="nav" onClick={() => setOpen(!open)}>
           {open ? 'Close' : 'Menu'}
