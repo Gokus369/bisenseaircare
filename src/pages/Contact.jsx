@@ -21,7 +21,7 @@ export default function Contact() {
     e.preventDefault()
     if (e.nativeEvent.submitter?.value === 'email') {
       const subject = 'Enquiry' + (f.product ? `: ${f.product}` : '')
-      window.location.href = `mailto:${company.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`
+      window.location.href = `mailto:${company.enquiryEmails.join(',')}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`
     } else {
       window.open(waLink(text), '_blank', 'noopener')
     }

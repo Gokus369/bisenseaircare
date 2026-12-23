@@ -11,6 +11,8 @@ export const company = {
   whatsapp2: '+91 91751 64765',
   whatsapp2Raw: '919175164765',
   email: 'sreesudhanv@biosenseaircare.com',
+  // The contact form's "Continue in email" button writes to these two only.
+  enquiryEmails: ['sreesudhanv@biosenseaircare.com', 'info@biosenseaircare.com'],
   emails: [
     ['Super Admin', 'sreesudhanv@biosenseaircare.com'],
     ['Info Desk', 'info@biosenseaircare.com'],
