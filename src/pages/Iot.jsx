@@ -1,4 +1,4 @@
-import { iotSections, partner } from '../data/iot'
+import { iotSections, partner, intro, capabilities, industries } from '../data/iot'
 import { waLink } from '../data/company'
 import { asset } from '../asset'
 import useTitle from '../useTitle'
@@ -8,12 +8,22 @@ export default function Iot() {
   return (
     <>
       <section className="wrap page">
+        <p className="kicker">{intro.kicker}</p>
         <h1>Automation and IoT monitoring</h1>
-        <p className="lead">Wireless sensors, gateways and dashboards that watch temperature, humidity, energy use and machine condition, and alert you when something drifts.</p>
+        <p className="tagline">{intro.tagline}</p>
+        <p className="lead">{intro.lead}</p>
         <p className="dealer">{partner.line}</p>
-        <nav className="jump" aria-label="On this page">
-          {iotSections.map((s) => <a key={s.id} href={`#${s.id}`}>{s.title}</a>)}
-        </nav>
+        <h2 className="caps-title">What we offer</h2>
+        <div className="caps">
+          {capabilities.map((c) => (
+            <a key={c.title} className="cap" href={`#${c.to}`}>
+              <h3>{c.title}</h3>
+              <p>{c.text}</p>
+            </a>
+          ))}
+        </div>
+        <h2 className="caps-title">Industries we support</h2>
+        <ul className="chips">{industries.map((x) => <li key={x}>{x}</li>)}</ul>
       </section>
       {iotSections.map((s, i) => (
         <section key={s.id} id={s.id} className={i % 2 ? 'iot tint' : 'iot'}>

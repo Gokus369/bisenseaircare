@@ -7,6 +7,52 @@ export const partner = {
   line: 'Authorised partner of Tranquility IoT & Big Data Solutions (TIBS)',
 }
 
+// Page introduction, condensed from BioSense AirCare's own "Industrial Automation, IIoT & Intelligent Monitoring" text.
+export const intro = {
+  kicker: 'Industrial automation, IIoT and intelligent monitoring',
+  tagline: 'Connecting industries. Empowering intelligence. Enabling precision.',
+  lead: 'Through our technology partnership with TIBS, we connect sensors, controllers, gateways and dashboards so you can see and act on your operating conditions in real time, from a single machine to a whole plant.',
+}
+
+export const capabilities = [
+  {
+    title: 'Environmental monitoring and control',
+    to: 'temperature-humidity',
+    text: 'Temperature, humidity, light, pressure and differential pressure, liquid temperature, level and flow. Set limits for each reading and get alerts by app, email or SMS.',
+  },
+  {
+    title: 'Machine health monitoring',
+    to: 'machines',
+    text: 'Vibration and bearing condition, motor temperature and RPM, pressure and oil temperature, with early warnings before a fault stops the line, and running, idle and off time for each machine.',
+  },
+  {
+    title: 'Energy and power monitoring',
+    to: 'energy',
+    text: 'Voltage, current, power, power factor, frequency and active and reactive energy, single- or three-phase, showing which machines use the most and when demand peaks.',
+  },
+  {
+    title: 'Connecting existing equipment',
+    to: 'connect',
+    text: 'Adaptors and gateways bring machines, meters and controllers you already own online over Modbus RTU/TCP, BACnet, RS232/RS485, OPC or SNMP, sending over Wi-Fi, BLE, Zigbee, LoRa or 4G/5G.',
+  },
+  {
+    title: 'Central dashboards and analytics',
+    to: 'connect',
+    text: 'Live readings, history and trends, threshold alerts and device health on web and mobile dashboards. The gateway can process data and act on site, without relying on the cloud.',
+  },
+]
+
+export const industries = [
+  'Pharmaceutical and biotechnology manufacturing',
+  'Hospitals and healthcare',
+  'R&D laboratories',
+  'Semiconductor and electronics manufacturing',
+  'Aerospace and defence',
+  'Food processing and cold chain',
+  'Industrial manufacturing',
+  'Energy, utilities and electrical infrastructure',
+]
+
 const img = (file, alt) => ({ src: `/images/iot/${file}.webp`, alt })
 
 export const iotSections = [
