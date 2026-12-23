@@ -8,10 +8,9 @@ import NotFound from './NotFound'
 const fmt = (n) => n.toLocaleString('en-IN')
 
 const photos = [
-  ['/images/ductable/greenhouse.webp', 'Dehumidifier among crops in a greenhouse', 'Greenhouses'],
-  // Lab and cleanroom photos: Pexels 9574569 and 9574352 (Pexels licence, free for commercial use)
-  ['/images/ductable/lab.webp', 'Clinical laboratory with analysers', 'Laboratories'],
-  ['/images/ductable/cleanroom.webp', 'Technician in protective clothing in a cleanroom corridor', 'Cleanrooms'],
+  ['/images/ductable/greenhouse.webp', 'TASS dehumidifier hung from a greenhouse roof, ducted over the crops', 'Greenhouses'],
+  ['/images/ductable/lab.webp', 'TASS dehumidifier above the ceiling grid of a research laboratory', 'Laboratories'],
+  ['/images/ductable/cleanroom.webp', 'Ducted TASS dehumidifier mounted on the ceiling of a pharmaceutical cleanroom', 'Cleanrooms'],
 ]
 
 function Photos() {
