@@ -7,6 +7,22 @@ import NotFound from './NotFound'
 
 const fmt = (n) => n.toLocaleString('en-IN')
 
+const photos = [
+  ['/images/ductable/greenhouse.webp', 'Dehumidifier among crops in a greenhouse', 'Greenhouses'],
+  ['/images/ductable/lab.webp', 'Dehumidifier in a laboratory', 'Laboratories'],
+  ['/images/ductable/cleanroom.webp', 'Dehumidifier in a pharmaceutical cleanroom', 'Cleanrooms'],
+]
+
+function Photos() {
+  return (
+    <div className="in-use">
+      {photos.map(([src, alt, label]) => (
+        <figure key={src}><img src={asset(src)} alt={alt} loading="lazy" /><figcaption>{label}</figcaption></figure>
+      ))}
+    </div>
+  )
+}
+
 export function DuctableList() {
   useTitle('Ductable dehumidifiers for cleanrooms')
   const [air, setAir] = useState(0)
@@ -21,6 +37,7 @@ export function DuctableList() {
       <section className="wrap page">
         <h1>Ductable dehumidifiers for cleanroom applications</h1>
         <p className="lead">Ceiling-mounted units that control room humidity between 40 and 95% RH, at 5 to 38°C. Filtration and room pressure stay with your air-handling system.</p>
+        <Photos />
       </section>
       <section className="wrap">
         <div className="filters">
@@ -115,6 +132,7 @@ function Unit({ p }) {
           <Link className="btn" to={`/contact?product=${p.model}`}>Ask for a quote</Link>
         </div>
       </div>
+      {p.id === '350p' && <Photos />}
       <h2>Specifications</h2>
       <table className="spec"><tbody>{spec.map(([a, b]) => <tr key={a}><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody></table>
       <h2>Closest in capacity</h2>
