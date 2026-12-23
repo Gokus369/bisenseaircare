@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
-import { cabinets, gallery, packaging } from '../data/cabinets'
+import { cabinets, gallery, packaging, cabinetIntro, cabinetFeatures, cabinetIndustries } from '../data/cabinets'
 import { company } from '../data/company'
 import { asset } from '../asset'
 import useTitle from '../useTitle'
@@ -27,8 +27,11 @@ export function CabinetList() {
     <>
       <section className="wrap page">
         <img className="brand-mark" src={asset('/images/superdry-totech.png')} alt="Super Dry Totech EU, more than just dry air" width="583" height="269" />
+        <p className="kicker">{cabinetIntro.kicker}</p>
         <h1>SuperDry drying cabinets</h1>
-        <p className="lead">Dry storage and drying for moisture-sensitive components, made by Totech Europe B.V. in Zwolle, Netherlands.</p>
+        <p className="tagline">{cabinetIntro.tagline}</p>
+        <p className="lead">{cabinetIntro.lead}</p>
+        <p>{cabinetIntro.why}</p>
         <p className="dealer">{company.name} is an authorised Totech dealer.</p>
         <div className="gallery">
           {gallery.map((g) => (
@@ -38,8 +41,17 @@ export function CabinetList() {
             </Link>
           ))}
         </div>
+        <h2 className="caps-title">Technology and engineering</h2>
+        <div className="caps">
+          {cabinetFeatures.map((f) => (
+            <div key={f.title} className="cap"><h3>{f.title}</h3><p>{f.text}</p></div>
+          ))}
+        </div>
+        <h2 className="caps-title">Where it is used</h2>
+        <ul className="chips">{cabinetIndustries.map((x) => <li key={x}>{x}</li>)}</ul>
       </section>
       <section className="wrap series">
+        <h2>Product series</h2>
         {cabinets.map((c) => (
           <Link className="series-row" key={c.id} to={`/drying-cabinets/${c.id}`}>
             <div><h2>{c.name}</h2><p className="kind">{c.kind}</p><p>{c.text}</p></div>

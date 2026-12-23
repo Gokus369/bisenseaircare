@@ -11,6 +11,30 @@ const big = '1190 × 1533 × 630'
 const esd = 'ESD safe design (IEC 61340-5-1)'
 const logger = 'Integrated data logger, Ethernet interface and free PC software'
 
+// Page introduction, condensed from BioSense AirCare's own drying cabinet text.
+export const cabinetIntro = {
+  kicker: 'Totech SuperDry, Netherlands',
+  tagline: 'Protecting critical components through precision moisture control',
+  lead: 'Through our association with Totech of the Netherlands, we bring SuperDry drying cabinets to India. They protect moisture-sensitive components, semiconductors, PCBs, ICs and precision instruments from moisture damage, from compact laboratory cabinets to industrial storage and walk-in dry rooms.',
+  why: 'Moisture absorbed during storage can harm soldering, reliability and long-term product quality. SuperDry cabinets hold a set low humidity, recover quickly after the door is opened, and record the conditions your parts were kept in.',
+}
+
+export const cabinetFeatures = [
+  { title: 'Precision humidity control', text: 'Drying units hold a controlled low-humidity climate. High-performance models reach below 0.5% RH.' },
+  { title: 'Desiccant drying', text: 'Maintenance-free drying units with built-in fans. Dynamic regeneration on selected models improves drying and cuts energy use.' },
+  { title: 'Fast recovery', text: 'High-performance drying restores the set humidity quickly after a door opening, limiting moisture exposure during handling.' },
+  { title: 'Precision sensors', text: 'Built-in sensors measure humidity and temperature continuously, so you can keep storage within defined limits.' },
+  { title: 'Control, alarms and data logging', text: 'PLC control, touchscreens, programmable limits and humidity, temperature and door alarms on selected ranges, with logged climate history for traceability.' },
+  { title: 'ESD-safe construction', text: 'Selected models offer electrostatic discharge protection to IEC 61340-5-1 for safe storage of sensitive electronics.' },
+]
+
+export const cabinetIndustries = [
+  'Electronics manufacturing',
+  'Semiconductor production',
+  'Aerospace and defence',
+  'Research laboratories',
+]
+
 export const cabinets = [
   {
     id: 'sdb', name: 'SDB series', kind: 'Entrance model', rh: 5, rhText: 'below 5% RH', recovery: '30 min to below 5% RH', sensor: '±5% RH', heat: 'None',
