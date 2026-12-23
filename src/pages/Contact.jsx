@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { company, waLink } from '../data/company'
 import useTitle from '../useTitle'
+import PhoneLines from '../PhoneLines'
 
 export default function Contact() {
   useTitle('Contact')
@@ -48,8 +49,7 @@ export default function Contact() {
         <h2>{company.contact}</h2>
         <p>{company.role}</p>
         <dl>
-          <dt>Phone and WhatsApp</dt><dd><a href={`tel:+${company.phoneRaw}`}>{company.phone}</a></dd>
-          <dt>WhatsApp</dt><dd><a href={`https://wa.me/${company.whatsapp2Raw}`}>{company.whatsapp2}</a></dd>
+          <dt>Phone</dt><dd className="phones"><PhoneLines /></dd>
           {company.emails.map(([label, mail]) => (
             <div key={mail} className="mail-row"><dt>{label}</dt><dd><a href={`mailto:${mail}`}>{mail}</a></dd></div>
           ))}

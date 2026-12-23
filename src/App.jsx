@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { asset } from './asset'
-import { company, waLink } from './data/company'
+import { company } from './data/company'
+import PhoneLines from './PhoneLines'
 import Home from './pages/Home'
 import { CabinetList, CabinetDetail } from './pages/Cabinets'
 import { DuctableList, DuctableDetail } from './pages/Ductable'
@@ -57,8 +58,7 @@ function Footer() {
         </div>
         <address>{company.address.map((l) => <span key={l}>{l}</span>)}</address>
         <div className="foot-links">
-          <a href={`tel:+${company.phoneRaw}`}>{company.phone}</a>
-          <a href={waLink('Hello BioSense AirCare')}>WhatsApp</a>
+          <PhoneLines />
           <a href={`mailto:${company.email}`}>{company.email}</a>
           <span>GSTIN {company.gst}</span>
         </div>

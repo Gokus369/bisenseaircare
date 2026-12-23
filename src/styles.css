@@ -181,6 +181,14 @@ dd { margin: 0 0 .7rem; font-weight: 600 }
 .contact aside { background: var(--mist); padding: 2rem; border-radius: var(--r); align-self: start }
 .contact aside h2 { margin-bottom: .2em }
 .contact aside a { overflow-wrap: anywhere }
+/* phone numbers with call and WhatsApp icons */
+.phone-line { display: flex !important; align-items: center; gap: .4rem; margin-bottom: .45rem }
+.ico { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; color: #fff !important; flex: none }
+.ico.call { background: var(--teal) }
+.ico.wa-ico { background: #25d366 }
+.ico:hover { filter: brightness(1.1) }
+.foot .ico.call { background: #fff; color: var(--teal) !important }
+.phone-line .wa-ico + a, .phone-line .call + .wa-ico + a { margin-left: .2rem }
 footer { background: #07303f; color: #d5e5ea; padding: 3rem 0 }
 .foot { display: grid; grid-template-columns: 1.3fr 1fr 1.2fr; gap: 2rem }
 .foot strong { color: #fff; font-size: 1.15rem }
