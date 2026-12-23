@@ -9,8 +9,9 @@ const fmt = (n) => n.toLocaleString('en-IN')
 
 const photos = [
   ['/images/ductable/greenhouse.webp', 'Dehumidifier among crops in a greenhouse', 'Greenhouses'],
-  ['/images/ductable/lab.webp', 'Dehumidifier in a laboratory', 'Laboratories'],
-  ['/images/ductable/cleanroom.webp', 'Dehumidifier in a pharmaceutical cleanroom', 'Cleanrooms'],
+  // Lab and cleanroom photos: Pexels 9574569 and 9574352 (Pexels licence, free for commercial use)
+  ['/images/ductable/lab.webp', 'Clinical laboratory with analysers', 'Laboratories'],
+  ['/images/ductable/cleanroom.webp', 'Technician in protective clothing in a cleanroom corridor', 'Cleanrooms'],
 ]
 
 function Photos() {
