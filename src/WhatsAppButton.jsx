@@ -1,16 +1,13 @@
 import { useLocation } from 'react-router-dom'
 import { waLink } from './data/company'
 import { cabinets } from './data/cabinets'
-import { ductable } from './data/ductable'
 
 // The message names whatever the visitor is looking at.
 function messageFor(pathname) {
   const [section, id] = pathname.split('/').filter(Boolean)
   const cabinet = section === 'drying-cabinets' && cabinets.find((c) => c.id === id)
-  const unit = section === 'ductable-dehumidifiers' && ductable.find((p) => p.id === id)
   let topic = 'your products'
   if (cabinet) topic = `the SuperDry ${cabinet.name}`
-  else if (unit) topic = `the ${unit.model} ductable dehumidifier`
   else if (section === 'drying-cabinets') topic = 'your drying cabinets'
   else if (section === 'ductable-dehumidifiers') topic = 'your ductable dehumidifiers for cleanrooms'
   else if (section === 'automation-iot') topic = 'TIBS automation and IoT monitoring'

@@ -41,6 +41,8 @@ nav a { color: var(--ink); text-decoration: none; font-weight: 550; padding: .4r
 nav a:hover, nav a.active { border-color: var(--green) }
 .menu { display: none }
 
+.enquire { margin-top: 3rem; background: var(--mist); border-radius: var(--r); padding: 1.6rem 1.8rem; max-width: 820px }
+.enquire h2 { margin-top: 0 }
 /* ductable photos in use */
 .in-use { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 1.5rem 0 0 }
 .in-use figure { margin: 0 }

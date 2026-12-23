@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { cabinets } from '../data/cabinets'
-import { ductable } from '../data/ductable'
 import { company } from '../data/company'
 import { asset } from '../asset'
 import useTitle from '../useTitle'
@@ -35,7 +34,7 @@ function HumidityScale() {
               <img src={asset('/images/901e.webp')} alt="" />
               <div>
                 <h3>Ductable dehumidifiers</h3>
-                <p>For whole rooms, including cleanrooms. {ductable.length} models that control humidity from 40 to 95% RH.</p>
+                <p>For whole rooms, including cleanrooms. They control humidity from 40 to 95% RH.</p>
               </div>
             </Link>
           ) : (
@@ -82,7 +81,7 @@ export default function Home() {
         <div>
           <h2>Ductable dehumidifiers for cleanroom applications</h2>
           <p>Ceiling-mounted units keep the floor clear. The range runs from 200 to 8,500 m³/h, with drainage through a hose.</p>
-          <Link className="more" to="/ductable-dehumidifiers">Filter the {ductable.length} models</Link>
+          <Link className="more" to="/ductable-dehumidifiers">See ductable dehumidifiers</Link>
         </div>
         <img src={asset('/images/503e.webp')} alt="DJDD-503E dehumidifier with round duct collars" loading="lazy" />
       </section>
