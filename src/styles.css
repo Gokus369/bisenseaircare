@@ -153,8 +153,8 @@ dd { margin: 0 0 .7rem; font-weight: 600 }
 .unit dl div { display: flex; justify-content: space-between; border-bottom: 1px solid var(--line); padding: .3rem 0 }
 .unit dd { margin: 0 }
 .empty { padding: 3rem 0 }
-.unit-top { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: center; margin-bottom: 3.5rem }
-.unit-top img { width: 100%; max-height: 420px; object-fit: contain }
+.unit-top { max-width: 68ch; margin-bottom: 3rem }
+.writeup { margin: 1.25rem 0 1.75rem }
 .spec { max-width: 820px; margin-bottom: 3.5rem }
 .spec th { width: 42%; font-weight: 500; color: var(--soft) }
 .spec td { font-weight: 600 }
