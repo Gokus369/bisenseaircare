@@ -11,6 +11,12 @@ export const company = {
   whatsapp2: '+91 91751 64765',
   whatsapp2Raw: '919175164765',
   email: 'sreesudhanv@biosenseaircare.com',
+  emails: [
+    ['Super Admin', 'sreesudhanv@biosenseaircare.com'],
+    ['Info Desk', 'info@biosenseaircare.com'],
+    ['GeM', 'GeM_biosense@biosenseaircare.com'],
+    ['Import / Export', 'import_export@biosenseaircare.com'],
+  ],
   address: ['1382, 3rd Floor, Raji Nivas', 'Saswad Road, Pune 412308', 'Maharashtra, India'],
 }
 

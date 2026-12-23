@@ -50,7 +50,9 @@ export default function Contact() {
         <dl>
           <dt>Phone and WhatsApp</dt><dd><a href={`tel:+${company.phoneRaw}`}>{company.phone}</a></dd>
           <dt>WhatsApp</dt><dd><a href={`https://wa.me/${company.whatsapp2Raw}`}>{company.whatsapp2}</a></dd>
-          <dt>Email</dt><dd><a href={`mailto:${company.email}`}>{company.email}</a></dd>
+          {company.emails.map(([label, mail]) => (
+            <div key={mail} className="mail-row"><dt>{label}</dt><dd><a href={`mailto:${mail}`}>{mail}</a></dd></div>
+          ))}
           <dt>Office</dt>
           <dd>{company.name}<br />{company.address.map((l) => <span key={l}>{l}<br /></span>)}<a href={map}>Open in Google Maps</a></dd>
           <dt>GSTIN</dt><dd>{company.gst}</dd>

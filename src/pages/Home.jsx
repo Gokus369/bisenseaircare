@@ -31,7 +31,6 @@ function HumidityScale() {
         <div className="scale-result" aria-live="polite">
           {rh === 40 ? (
             <Link className="scale-item wide" to="/ductable-dehumidifiers">
-              <img src={asset('/images/901e.webp')} alt="" />
               <div>
                 <h3>Ductable dehumidifiers</h3>
                 <p>For whole rooms, including cleanrooms. They control humidity from 40 to 95% RH.</p>
@@ -77,13 +76,12 @@ export default function Home() {
         <img src={asset('/images/dry-room.webp')} alt="SuperDry SDR walk-in dry room, open and closed" loading="lazy" />
       </section>
       <section className="tint"><div className="wrap"><DryingTime /></div></section>
-      <section className="wrap split flip">
+      <section className="wrap split solo">
         <div>
           <h2>Ductable dehumidifiers for cleanroom applications</h2>
           <p>Ceiling-mounted units keep the floor clear. The range runs from 200 to 8,500 m³/h, with drainage through a hose.</p>
           <Link className="more" to="/ductable-dehumidifiers">See ductable dehumidifiers</Link>
         </div>
-        <img src={asset('/images/503e.webp')} alt="DJDD-503E dehumidifier with round duct collars" loading="lazy" />
       </section>
       <section className="tint">
         <div className="wrap split">

@@ -4,10 +4,10 @@ import { asset } from '../asset'
 import useTitle from '../useTitle'
 
 const photos = [
-  ['/images/ductable/greenhouse.webp', 'TASS dehumidifier hung from a greenhouse roof, ducted over the crops', 'Greenhouses'],
-  ['/images/ductable/lab.webp', 'TASS dehumidifier above the ceiling grid of a research laboratory', 'Laboratories'],
-  ['/images/ductable/cleanroom.webp', 'Ducted TASS dehumidifier mounted on the ceiling of a pharmaceutical cleanroom', 'Cleanrooms'],
-  ['/images/ductable/operating-theatre.webp', 'Ducted TASS dehumidifier on the ceiling of a hospital operating theatre', 'Operating theatres'],
+  ['/images/ductable/greenhouse.webp', 'TASS dehumidifier hung from a greenhouse roof, ducted over the crops', 'Agriculture research centre'],
+  ['/images/ductable/lab.webp', 'TASS dehumidifier above the ceiling grid of a research laboratory', 'R&D labs'],
+  ['/images/ductable/cleanroom.webp', 'Ducted TASS dehumidifier mounted on the ceiling of a pharmaceutical cleanroom', 'Pharmaceutical cleanrooms'],
+  ['/images/ductable/operating-theatre.webp', 'Ducted TASS dehumidifier on the ceiling of a hospital operation theatre', 'Operation theatre'],
 ]
 
 export function DuctableList() {
