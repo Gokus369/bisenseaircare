@@ -1,7 +1,7 @@
 export const company = {
   name: 'BioSense AirCare Pvt. Ltd.',
   tagline: 'The Temperature & RH specialist',
-  certification: 'ISO 9001:2015 & CE certified company',
+  certification: 'ISO 9001 - 2015 & CE certified company',
   dealer: 'Authorised dealer of SuperDry Totech, Netherlands',
   gst: '27AANCB6647A1ZN',
   contact: 'Sreesudhan V.',

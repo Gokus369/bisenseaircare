@@ -27,7 +27,7 @@ function Header() {
           <span className="brand-text">
             <span className="brand-name">BioSense AirCare <span className="nw">Pvt. Ltd.</span></span>
             <span className="brand-line">‘{company.tagline}’</span>
-            <span className="brand-cert">ISO 9001 - 2015 &amp; CE certified company</span>
+            <span className="brand-cert">{company.certification}</span>
           </span>
         </Link>
         <button className="menu" aria-expanded={open} aria-controls="nav" onClick={() => setOpen(!open)}>
