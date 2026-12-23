@@ -66,7 +66,6 @@ export function DuctableList() {
           <div className="grid">
             {list.map((p) => (
               <Link className="unit" key={p.id} to={`/ductable-dehumidifiers/${p.id}`}>
-                <div className="pic"><img src={asset(p.image)} alt="" loading="lazy" /></div>
                 <h2>{p.model}</h2>
                 <dl>
                   <div><dt>Airflow</dt><dd>{fmt(p.air)} m³/h</dd></div>

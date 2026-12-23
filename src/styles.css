@@ -144,7 +144,8 @@ dd { margin: 0 0 .7rem; font-weight: 600 }
 .filters label, .filters p { margin: 0 }
 .filters p { padding-bottom: .75rem; font-weight: 600; min-width: 9.5rem; text-align: right }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 2.5rem 1.8rem; margin-top: 2.2rem }
-.unit { color: inherit; text-decoration: none }
+.unit { color: inherit; text-decoration: none; border: 1px solid var(--line); border-radius: var(--r); padding: .2rem 1rem .8rem; background: #fff }
+.unit:hover { border-color: var(--blue) }
 .pic { border: 1px solid var(--line); border-radius: var(--r); padding: 1rem; background: #fff }
 .unit .pic img { height: 180px; width: 100%; object-fit: contain }
 .unit:hover .pic { border-color: var(--blue) }
