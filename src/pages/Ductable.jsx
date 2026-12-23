@@ -11,6 +11,7 @@ const photos = [
   ['/images/ductable/greenhouse.webp', 'TASS dehumidifier hung from a greenhouse roof, ducted over the crops', 'Greenhouses'],
   ['/images/ductable/lab.webp', 'TASS dehumidifier above the ceiling grid of a research laboratory', 'Laboratories'],
   ['/images/ductable/cleanroom.webp', 'Ducted TASS dehumidifier mounted on the ceiling of a pharmaceutical cleanroom', 'Cleanrooms'],
+  ['/images/ductable/operating-theatre.webp', 'Ducted TASS dehumidifier on the ceiling of a hospital operating theatre', 'Operating theatres'],
 ]
 
 function Photos() {
